@@ -1,1 +1,1 @@
-# Deze pagina is voor ideeën.
+# Deze pagina is voor ideeën
